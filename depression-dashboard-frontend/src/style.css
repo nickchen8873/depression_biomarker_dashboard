@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 設定全域深色背景 */
+body {
+  background-color: #1e1e1e;
+  color: #ffffff;
+}
