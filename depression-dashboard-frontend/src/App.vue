@@ -238,7 +238,7 @@
           <div class="flex gap-4">
              <label class="cursor-pointer bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition flex items-center gap-2">
               <span>Upload Data</span>
-              <input ref="fileInput" type="file" accept=".csv" class="hidden" @change="handleFileUpload" />
+              <input ref="fileInput" type="file" accept=".csv,.json" class="hidden" @change="handleFileUpload" />
             </label>
           </div>
         </header>
@@ -250,7 +250,7 @@
         <div v-if="isLoading" class="text-center py-20 text-blue-400 animate-pulse">Processing Data...</div>
     
         <div v-if="!analysisResult && !isLoading" class="text-center py-32 border border-dashed border-gray-800 rounded-xl bg-[#1a1a1a]">
-          <p class="text-gray-500">No data loaded. Please upload a CSV file.</p>
+          <p class="text-gray-500">No data loaded. Please upload a CSV or json file.</p>
         </div>
     
         <div v-if="analysisResult && !isLoading" class="grid grid-cols-1 lg:grid-cols-3 gap-6 animate-fade-in">
