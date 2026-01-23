@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./depression-dashboard-backend
+    container_name: my-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      # 將本地程式碼掛載進容器，實現後端即時熱重載
+      - ./depression-dashboard-backend:/app
+    environment:
+      - WATCHFILES_FORCE_POLLING=true # 確保熱重載在所有系統都生效
+
+  frontend:
+    build: ./depression-dashboard-frontend
+    container_name: my-frontend
+    ports:
+      - "5173:5173"
+    volumes:
+      # 掛載程式碼，但不掛載 node_modules (避免系統差異導致錯誤)
+      - ./depression-dashboard-frontend:/app
+      - /app/node_modules
+    depends_on:
+      - backend # 確保後端先啟動 (雖然 Vite 不一定要等，但邏輯上這樣較好)
