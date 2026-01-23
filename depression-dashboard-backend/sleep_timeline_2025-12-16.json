@@ -1,0 +1,175 @@
+{
+  "source": "Fitbit Web API sleep v1.2 (Get Sleep Log by Date Range)",
+  "range": {
+    "startDate": "2025-12-15",
+    "endDate": "2026-01-13"
+  },
+  "timezone": "Asia/Taipei",
+  "window": {
+    "start": "23:00",
+    "end": "12:00"
+  },
+  "days": [
+    {
+      "date": "2025-12-16",
+      "timezone": "Asia/Taipei",
+      "window": {
+        "start": "23:00",
+        "end": "12:00"
+      },
+      "segments": [
+        {
+          "start": "01:59",
+          "end": "02:00",
+          "stage": "wake"
+        },
+        {
+          "start": "02:00",
+          "end": "02:11",
+          "stage": "light"
+        },
+        {
+          "start": "02:11",
+          "end": "02:51",
+          "stage": "deep"
+        },
+        {
+          "start": "02:51",
+          "end": "02:59",
+          "stage": "light"
+        },
+        {
+          "start": "02:59",
+          "end": "03:30",
+          "stage": "rem"
+        },
+        {
+          "start": "03:30",
+          "end": "03:31",
+          "stage": "light"
+        },
+        {
+          "start": "03:31",
+          "end": "03:32",
+          "stage": "rem"
+        },
+        {
+          "start": "03:32",
+          "end": "03:32",
+          "stage": "light"
+        },
+        {
+          "start": "03:32",
+          "end": "03:33",
+          "stage": "rem"
+        },
+        {
+          "start": "03:33",
+          "end": "03:36",
+          "stage": "light"
+        },
+        {
+          "start": "03:36",
+          "end": "03:36",
+          "stage": "wake"
+        },
+        {
+          "start": "03:36",
+          "end": "03:54",
+          "stage": "light"
+        },
+        {
+          "start": "03:54",
+          "end": "03:55",
+          "stage": "deep"
+        },
+        {
+          "start": "03:55",
+          "end": "04:04",
+          "stage": "light"
+        },
+        {
+          "start": "04:04",
+          "end": "04:42",
+          "stage": "deep"
+        },
+        {
+          "start": "04:42",
+          "end": "04:43",
+          "stage": "light"
+        },
+        {
+          "start": "04:43",
+          "end": "04:44",
+          "stage": "wake"
+        },
+        {
+          "start": "04:44",
+          "end": "04:52",
+          "stage": "light"
+        },
+        {
+          "start": "04:52",
+          "end": "05:24",
+          "stage": "rem"
+        },
+        {
+          "start": "05:24",
+          "end": "05:26",
+          "stage": "wake"
+        },
+        {
+          "start": "05:26",
+          "end": "05:26",
+          "stage": "rem"
+        },
+        {
+          "start": "05:26",
+          "end": "06:39",
+          "stage": "light"
+        },
+        {
+          "start": "06:39",
+          "end": "06:42",
+          "stage": "wake"
+        },
+        {
+          "start": "06:42",
+          "end": "06:43",
+          "stage": "rem"
+        },
+        {
+          "start": "06:43",
+          "end": "06:43",
+          "stage": "wake"
+        },
+        {
+          "start": "06:43",
+          "end": "06:45",
+          "stage": "rem"
+        },
+        {
+          "start": "06:45",
+          "end": "06:47",
+          "stage": "wake"
+        },
+        {
+          "start": "06:47",
+          "end": "06:55",
+          "stage": "rem"
+        },
+        {
+          "start": "06:55",
+          "end": "07:10",
+          "stage": "wake"
+        }
+      ],
+      "totalsMinutes": {
+        "wake": 26,
+        "rem": 75,
+        "light": 133,
+        "deep": 78
+      }
+    }
+  ]
+}
